@@ -9,6 +9,9 @@ verze dle [Semantic Versioning](https://semver.org/lang/cs/).
 
 ## [Unreleased]
 
+### Security
+- Vite 8.3.6 → 8.4.1 kvůli CVE-2026-140097 (CVSS 9.1) (spuštění kódu přes dev server dostupný ze sítě; produkční build netýká). Ověřeno: lint, `vite build`, `npm audit` 0.
+
 ### Added
 - Ikona webu z Jakubovy kresby hlavy (vektor): růžová, v tmavém motivu fialová a přepíná se s ním; `.ico` pro starší prohlížeče, ikona na plochu telefonu se soutiskem a `site.webmanifest`.
 - SEO: popis stránky, Open Graph a náhledový obrázek pro sdílení (`og-image.jpg`), kanonická adresa, `robots.txt`, `sitemap.xml`, `llms.txt`.
