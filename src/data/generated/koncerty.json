@@ -1,5 +1,5 @@
 {
-  "vygenerovano": "2026-12-17T10:44:11Z",
+  "vygenerovano": "2026-12-18T10:16:11Z",
   "koncerty": [
     {
       "date": "2026-11-20",
@@ -48,6 +48,17 @@
       "city": "Liberec",
       "venue": "Klub Stamina",
       "band": "Šimanský Niesner"
+    },
+    {
+      "date": "2026-12-19",
+      "city": "Brno",
+      "venue": "Kafara",
+      "band": "Šimanský Niesner"
+    },
+    {
+      "date": "2027-05-22",
+      "city": "Kopřivnice",
+      "venue": "Festival MNDL 2027"
     }
   ]
 }
